@@ -1,0 +1,11 @@
+Aigerim;books;completed;4500;BOO-101
+Daniyar;electronics;completed;85000;ELE-102
+Madina;books;cancelled;3200;BOO-103
+Aigerim;electronics;cancelled;15900;ELE-104
+Timur;electronics;completed;27500;ELE-105
+Daniyar;books;completed;6800;BOO-106
+Madina;electronics;completed;12000;ELE-107
+Timur;books;cancelled;4500;BOO-108
+Aigerim;books;completed;9900;BOO-109
+Daniyar;electronics;cancelled;54000;ELE-110
+Aigerim;electronics;completed;4000.0;BOO-010
